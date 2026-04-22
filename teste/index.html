@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Trail — Plataforma 2D</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="overlay">
+            <div id="ui">
+                <div class="ui-panel">
+                    <div class="ui-title">Score</div>
+                    <div class="ui-value" id="scoreDisplay">0</div>
+                </div>
+                <div class="ui-panel">
+                    <div class="ui-title">Coins</div>
+                    <div class="ui-value" id="coinDisplay">0</div>
+                </div>
+                <div class="ui-panel">
+                    <div class="ui-title">Level</div>
+                    <div class="ui-value" id="levelDisplay">1</div>
+                </div>
+            </div>
+
+            <div class="controls-hint">
+                <div class="key-hint"><span class="key">A / D</span> Mover</div>
+                <div class="key-hint"><span class="key">Espaço</span> Pular</div>
+                <div class="key-hint"><span class="key">F</span> Fullscreen</div>
+            </div>
+
+            <div class="touch-controls">
+                <div class="left-controls">
+                    <button class="touch-btn" id="btnLeft" aria-label="Mover para esquerda">
+                        <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+                    </button>
+                    <button class="touch-btn" id="btnRight" aria-label="Mover para direita">
+                        <svg viewBox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+                    </button>
+                </div>
+                <div class="right-controls">
+                    <button class="touch-btn action-btn" id="btnJump" aria-label="Pular">
+                        <svg viewBox="0 0 24 24"><path d="M7 14l5-5 5 5z"/></svg>
+                    </button>
+                </div>
+            </div>
+
+            <div id="startScreen">
+                <h1 class="game-title">NEON TRAIL</h1>
+                <p class="game-subtitle">Cyber Plataforma</p>
+                <button class="start-btn" id="startBtn">JOGAR</button>
+            </div>
+
+            <div id="gameOverScreen">
+                <h1 class="game-title">GAME OVER</h1>
+                <p class="game-subtitle">Sua jornada termina aqui</p>
+                <div class="final-score" id="finalScore">0</div>
+                <button class="restart-btn" id="restartBtn">TENTAR NOVAMENTE</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
